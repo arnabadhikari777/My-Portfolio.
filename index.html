@@ -3,136 +3,267 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Arnab Adhikari - Student Developer | Python, Flask, SQLite Portfolio" />
+  <meta name="description" content="Arnab Adhikari — Python Expert & Backend Architect | Sci-Fi Interactive Portfolio" />
   <meta name="author" content="Arnab Adhikari" />
-  <meta name="theme-color" content="#0a0f1a" />
-  <title>Arnab Adhikari | Portfolio</title>
+  <meta name="theme-color" content="#04070f" />
+  <title>Arnab Adhikari | Python Expert &amp; Backend Architect</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <div id="preloader">
-    <div class="loader">
-      <div class="loader-ring"></div>
-      <span class="loader-text">Arnab<span>.</span></span>
+  <!-- Sci-Fi Neural Python Canvas Background -->
+  <canvas id="scifi-canvas" aria-hidden="true"></canvas>
+  <div class="hud-grid-overlay" aria-hidden="true"></div>
+  <div class="hud-scanline" aria-hidden="true"></div>
+
+  <!-- Custom Tactical HUD Cursor (Desktop Pointer Only) -->
+  <div class="hud-cursor" id="hud-cursor" aria-hidden="true">
+    <div class="hud-cursor-ring"></div>
+    <div class="hud-cursor-dot"></div>
+  </div>
+
+  <!-- Sci-Fi Kernel Boot Preloader -->
+  <div id="preloader" role="status" aria-label="Loading Python Core">
+    <div class="loader-shell">
+      <div class="loader-core">
+        <svg class="py-reactor-svg" viewBox="0 0 140 140" aria-hidden="true">
+          <circle class="reactor-ring outer" cx="70" cy="70" r="62" />
+          <circle class="reactor-ring middle" cx="70" cy="70" r="48" />
+          <circle class="reactor-ring inner" cx="70" cy="70" r="34" />
+        </svg>
+        <div class="loader-icon"><i class="fab fa-python"></i></div>
+      </div>
+      <div class="loader-brand">ARNAB<span>.PY</span></div>
+      <div class="loader-terminal" id="loader-terminal">
+        <span class="prompt">&gt;&gt;&gt;</span> <span id="loader-status">initializing python_core v3.13...</span>
+      </div>
+      <div class="loader-bar"><div class="loader-bar-fill" id="loader-bar-fill"></div></div>
     </div>
   </div>
 
-  <div id="scroll-progress"></div>
+  <!-- Laser Scroll Progress Bar -->
+  <div id="scroll-progress" aria-hidden="true"></div>
 
+  <!-- Sci-Fi HUD Navbar -->
   <nav class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#home" class="logo">Arnab<span>.</span></a>
+      <a href="#home" class="logo" aria-label="Arnab Home">
+        <span class="logo-bracket">[</span>Arnab<span class="logo-ext">.py</span><span class="logo-bracket">]</span>
+      </a>
+
       <ul class="nav-links" id="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#team">Team</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#home" class="active"><span class="nav-idx">01</span>Home</a></li>
+        <li><a href="#about"><span class="nav-idx">02</span>About</a></li>
+        <li><a href="#skills"><span class="nav-idx">03</span>Python Core</a></li>
+        <li><a href="#team"><span class="nav-idx">04</span>Team</a></li>
+        <li><a href="#projects"><span class="nav-idx">05</span>Projects</a></li>
+        <li><a href="#contact"><span class="nav-idx">06</span>Contact</a></li>
       </ul>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
+
+      <div class="nav-right">
+        <div class="hud-telemetry" aria-hidden="true">
+          <span class="telemetry-dot"></span>
+          <span class="telemetry-label">PY 3.x</span>
+          <span class="telemetry-sep">|</span>
+          <span id="scroll-pct">00%</span>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </nav>
 
+  <!-- Hero Command Center -->
   <section id="home" class="hero">
-    <div class="hero-bg"></div>
+    <div class="hero-glow-mesh" aria-hidden="true"></div>
     <div class="container hero-content">
       <div class="hero-text">
-        <div class="badge">
-          <span class="pulse"></span>
-          Open to collaborate
+        <div class="hud-badge reveal-up">
+          <span class="pulse-core"></span>
+          <span class="badge-code">SYS.STATUS:</span>
+          <span>PYTHON EXPERT // OPEN TO COLLABORATE</span>
         </div>
-        <h1>Hi, I'm <span class="gradient">Arnab Adhikari</span></h1>
-        <h2 class="role">Backend Developer & Student</h2>
-        <p class="hero-desc">
-          I build real-world web apps with <strong>Python</strong>, <strong>Flask</strong> & <strong>SQLite</strong>.
-          I focus on solid backends while collaborating with my friend
-          <strong>Anubhab Dutta</strong> on full-stack projects.
+
+        <h1 class="hero-title reveal-up">
+          <span class="hero-greeting">INITIALIZING // I'M</span>
+          <span class="glitch-name" data-text="Arnab Adhikari" id="hero-name">Arnab Adhikari</span>
+        </h1>
+
+        <div class="role-console reveal-up" aria-live="polite">
+          <span class="console-prefix">&gt;&gt;&gt;</span>
+          <span class="role-typed" id="role-typed">Python Expert &amp; Backend Architect</span>
+          <span class="console-cursor" aria-hidden="true"></span>
+        </div>
+
+        <p class="hero-desc reveal-up">
+          No matter what language I explore, <strong>Python</strong> is my core superpower.
+          I engineer high-reliability backends, APIs, automation suites &amp; security tools with
+          <strong>Python</strong>, <strong>Flask</strong> &amp; <strong>SQLite</strong> — collaborating with
+          <strong>Anubhab Dutta</strong> on next-gen full-stack web apps.
         </p>
-        <div class="hero-actions">
-          <a href="#team" class="btn btn-primary">View Projects</a>
-          <a href="#contact" class="btn btn-outline">Contact Me</a>
+
+        <div class="hero-actions reveal-up">
+          <a href="#team" class="btn btn-primary magnetic">
+            <span class="btn-glow"></span>
+            <i class="fas fa-terminal"></i>
+            <span>Explore Missions</span>
+          </a>
+          <a href="#contact" class="btn btn-outline magnetic">
+            <i class="fas fa-satellite-dish"></i>
+            <span>Open Comms</span>
+          </a>
         </div>
-        <div class="hero-socials">
-          <a href="https://github.com/arnabadhikari777" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <a href="https://www.linkedin.com/in/arnab-adhikari-377277433" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="https://www.facebook.com/arnabadhikari7777" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-          <a href="https://www.instagram.com/arnabadhikari777" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="https://wa.me/919475781056" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-          <a href="mailto:arnabadhikari12517y@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+
+        <div class="hero-socials reveal-up">
+          <a href="https://github.com/arnabadhikari777" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/arnab-adhikari-377277433" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.facebook.com/arnabadhikari7777" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/arnabadhikari777" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/919475781056" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="mailto:arnabadhikari12517y@gmail.com" aria-label="Email" title="Email"><i class="fas fa-envelope"></i></a>
         </div>
       </div>
 
-      <div class="hero-visual">
-        <div class="avatar-wrap">
-          <div class="avatar-ring"></div>
-          <div class="avatar-ring ring-2"></div>
-          <img src="images/profilepic.webp" alt="Arnab Adhikari" class="avatar" />
-        </div>
-        <div class="floating-tech">
-          <span><i class="fab fa-python"></i></span>
-          <span><i class="fas fa-flask"></i></span>
-          <span><i class="fas fa-database"></i></span>
-          <span><i class="fab fa-js"></i></span>
+      <!-- Holographic Python Orbital Core -->
+      <div class="hero-visual reveal-scale">
+        <div class="holo-stage">
+          <svg class="holo-hud-svg" viewBox="0 0 380 380" aria-hidden="true">
+            <defs>
+              <linearGradient id="pyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#00f0ff" />
+                <stop offset="50%" stop-color="#3776ab" />
+                <stop offset="100%" stop-color="#ffd43b" />
+              </linearGradient>
+            </defs>
+            <circle class="hud-orbit orbit-1" cx="190" cy="190" r="176" stroke="url(#pyGrad)" />
+            <circle class="hud-orbit orbit-2" cx="190" cy="190" r="158" />
+            <circle class="hud-orbit orbit-3" cx="190" cy="190" r="140" />
+            <path class="hud-arc arc-top" d="M 90 42 A 170 170 0 0 1 290 42" />
+            <path class="hud-arc arc-bottom" d="M 290 338 A 170 170 0 0 1 90 338" />
+          </svg>
+
+          <div class="avatar-wrap">
+            <div class="avatar-scan-beam" aria-hidden="true"></div>
+            <img src="images/profilepic.webp" alt="Arnab Adhikari" class="avatar" />
+          </div>
+
+          <div class="core-tag">
+            <i class="fab fa-python"></i>
+            <span>PYTHON CORE // EXPERT</span>
+          </div>
+
+          <div class="floating-tech" aria-hidden="true">
+            <span class="tech-node node-1" title="Python"><i class="fab fa-python"></i></span>
+            <span class="tech-node node-2" title="Flask"><i class="fas fa-flask"></i></span>
+            <span class="tech-node node-3" title="SQLite"><i class="fas fa-database"></i></span>
+            <span class="tech-node node-4" title="JavaScript"><i class="fab fa-js"></i></span>
+          </div>
         </div>
       </div>
     </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+      <span>SCROLL</span>
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M6 9l6 6 6-6" />
+      </svg>
+    </a>
   </section>
 
+  <!-- Dual-Track Sci-Fi Ticker -->
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span>Python</span><span>Flask</span><span>SQLite</span><span>SQLAlchemy</span>
-      <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PWA</span>
-      <span>Backend Development</span><span>Open to Collaborate</span>
-      <span>Python</span><span>Flask</span><span>SQLite</span><span>SQLAlchemy</span>
-      <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PWA</span>
-      <span>Backend Development</span><span>Open to Collaborate</span>
+      <span class="hl-py"><i class="fab fa-python"></i> PYTHON EXPERT</span>
+      <span>FLASK ARCHITECTURE</span>
+      <span>SQLITE &amp; SQLALCHEMY</span>
+      <span>REST APIs</span>
+      <span>AUTOMATION SCRIPTS</span>
+      <span>STEGANOGRAPHY &amp; FORENSICS</span>
+      <span>PWA BACKENDS</span>
+      <span>HTML5 · CSS3 · JS</span>
+      <span>FULL-STACK COLLAB</span>
+      <span class="hl-py"><i class="fab fa-python"></i> PYTHON EXPERT</span>
+      <span>FLASK ARCHITECTURE</span>
+      <span>SQLITE &amp; SQLALCHEMY</span>
+      <span>REST APIs</span>
+      <span>AUTOMATION SCRIPTS</span>
+      <span>STEGANOGRAPHY &amp; FORENSICS</span>
+      <span>PWA BACKENDS</span>
+      <span>HTML5 · CSS3 · JS</span>
+      <span>FULL-STACK COLLAB</span>
     </div>
   </div>
 
+  <!-- About Section with Interactive Python REPL -->
   <section id="about" class="section">
     <div class="container">
-      <h2 class="section-title">About Me</h2>
+      <div class="section-head reveal-up">
+        <span class="section-kicker">// 02. IDENTITY_MODULE</span>
+        <h2 class="section-title">About <span>Me</span></h2>
+      </div>
+
       <div class="about-grid">
-        <div class="about-card code-card">
+        <!-- Interactive Python Console Card -->
+        <div class="code-card hud-panel tilt-card reveal-up">
+          <div class="hud-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
           <div class="code-header">
-            <span class="dot red"></span>
-            <span class="dot yellow"></span>
-            <span class="dot green"></span>
-            <span class="filename">developer.py</span>
+            <div class="code-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="filename"><i class="fab fa-python"></i> developer.py</span>
+            <span class="code-status">LIVE REPL</span>
           </div>
-          <pre class="code-body"><code><span class="kw">developer</span> = {
-  <span class="str">"name"</span>: <span class="str">"Arnab Adhikari"</span>,
-  <span class="str">"role"</span>: <span class="str">"Backend Developer"</span>,
-  <span class="str">"stack"</span>: [<span class="str">"Python"</span>, <span class="str">"Flask"</span>, <span class="str">"SQLite"</span>],
-  <span class="str">"teammate"</span>: <span class="str">"Anubhab Dutta"</span>,
-  <span class="str">"motto"</span>: <span class="str">"Learn by building"</span>,
-  <span class="str">"open_to_collab"</span>: <span class="bool">True</span>
-}</code></pre>
+          <pre class="code-body"><code><span class="dec">@python_expert</span>(level=<span class="str">"MASTER"</span>)
+<span class="kw">class</span> <span class="cls">ArnabAdhikari</span>:
+    <span class="attr">role</span> = <span class="str">"Python Specialist &amp; Backend Architect"</span>
+    <span class="attr">core_engine</span> = <span class="str">"Python 3"</span>
+    <span class="attr">stack</span> = [<span class="str">"Python"</span>, <span class="str">"Flask"</span>, <span class="str">"SQLite"</span>, <span class="str">"SQLAlchemy"</span>]
+    <span class="attr">teammate</span> = <span class="str">"Anubhab Dutta"</span>
+    <span class="attr">motto</span> = <span class="str">"Build real systems that scale"</span>
+    <span class="attr">open_to_collab</span> = <span class="bool">True</span></code></pre>
+
+          <div class="repl-controls">
+            <span class="repl-label">RUN CMD:</span>
+            <button type="button" class="repl-btn active" data-cmd="whoami">whoami()</button>
+            <button type="button" class="repl-btn" data-cmd="python">python_power()</button>
+            <button type="button" class="repl-btn" data-cmd="collab">collab()</button>
+            <button type="button" class="repl-btn" data-cmd="stats">stats()</button>
+          </div>
+          <div class="repl-output" id="repl-output" aria-live="polite">
+            <span class="out-prefix">&gt;&gt;&gt;</span> Arnab Adhikari :: Python Core Specialist &amp; Student Developer
+          </div>
         </div>
-        <div class="about-text">
-          <p>I'm a student developer passionate about building practical applications. My main stack is <strong>Python + Flask + SQLite</strong>. I also work with HTML, CSS and JavaScript.</p>
-          <p>I work closely with my friend <strong>Anubhab Dutta</strong> (<a href="https://github.com/duttaanubhab777-code" target="_blank" rel="noopener">@duttaanubhab777-code</a>), who is excellent at frontend. Together we create complete full-stack projects ? I handle the backend while he crafts clean and modern user interfaces.</p>
-          <p>I love turning everyday problems into working tools ? money managers, news sites, educational platforms, secure utilities and AI helpers.</p>
+
+        <div class="about-text reveal-up">
+          <p>
+            I'm a student developer obsessed with building practical, high-impact software. Regardless of which frontend or web technologies I learn along the way, <strong>Python</strong> is my deepest expertise — powering everything from <strong>Flask</strong> web architectures and <strong>SQLite</strong> databases to steganography forensics, automation utilities, and AI backends.
+          </p>
+          <p>
+            I collaborate closely with my friend <strong>Anubhab Dutta</strong> (<a href="https://github.com/duttaanubhab777-code" target="_blank" rel="noopener">@duttaanubhab777-code</a>), who excels at frontend engineering. Together we build complete full-stack products — I engineer the Python backend &amp; logic while he crafts sleek, modern user interfaces.
+          </p>
+          <p>
+            I love turning everyday challenges into working tools — finance managers, live news engines, interactive math/science platforms, privacy-first security utilities, and AI study companions.
+          </p>
+
           <div class="about-stats">
-            <div class="stat">
-              <b id="stat-projects">0</b>
-              <span>Projects</span>
+            <div class="stat hud-panel">
+              <b id="stat-projects" data-target="0">0</b>
+              <span>Total Projects</span>
             </div>
-            <div class="stat">
-              <b id="stat-team">0</b>
-              <span>Team Projects</span>
+            <div class="stat hud-panel">
+              <b id="stat-team" data-target="0">0</b>
+              <span>Team Builds</span>
             </div>
-            <div class="stat">
-              <b id="stat-live">0</b>
-              <span>Live Projects</span>
+            <div class="stat hud-panel">
+              <b id="stat-live" data-target="0">0</b>
+              <span>Live Deployments</span>
             </div>
           </div>
         </div>
@@ -140,107 +271,198 @@
     </div>
   </section>
 
+  <!-- Skills Section: Python Core Flagship + Arsenal -->
   <section id="skills" class="section section-alt">
     <div class="container">
-      <h2 class="section-title">Skills</h2>
+      <div class="section-head reveal-up">
+        <span class="section-kicker">// 03. NEURAL_STACK</span>
+        <h2 class="section-title">Python Core &amp; <span>Arsenal</span></h2>
+        <p class="section-subtitle">Engineered around deep <strong>Python</strong> mastery — backed by full-stack web capabilities</p>
+      </div>
+
+      <!-- Python Flagship Hero Module -->
+      <div class="python-flagship hud-panel tilt-card reveal-up">
+        <div class="hud-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <div class="flagship-icon-wrap">
+          <div class="flagship-ring"></div>
+          <i class="fab fa-python"></i>
+        </div>
+        <div class="flagship-content">
+          <div class="flagship-top">
+            <span class="flagship-badge">PRIMARY SPECIALIZATION // CORE ENGINE</span>
+            <span class="flagship-level">EXPERT TIER</span>
+          </div>
+          <h3>Python Ecosystem Mastery</h3>
+          <p>
+            Deep command over Python for scalable backend systems, REST APIs, automation pipelines, image processing &amp; LSB steganography, file compression, QR engineering, and clean object-oriented architecture.
+          </p>
+          <div class="flagship-pills">
+            <span>Flask &amp; Jinja2</span>
+            <span>SQLAlchemy ORM</span>
+            <span>Automation &amp; Scripting</span>
+            <span>Pillow / Image Forensics</span>
+            <span>API Integration</span>
+            <span>Data &amp; Utilities</span>
+          </div>
+        </div>
+        <div class="flagship-meter" aria-label="Python Core Mastery 98 percent">
+          <svg viewBox="0 0 120 120" class="radial-meter">
+            <circle class="meter-bg" cx="60" cy="60" r="50" />
+            <circle class="meter-fill" cx="60" cy="60" r="50" data-pct="98" />
+          </svg>
+          <div class="meter-val"><span>98%</span><small>CORE</small></div>
+        </div>
+      </div>
+
+      <!-- Secondary Skills Grid -->
       <div class="skills-grid">
-        <div class="skill-card">
-          <div class="skill-icon"><i class="fab fa-python"></i></div>
-          <h3>Python</h3>
-          <p>Backend logic, automation & APIs</p>
-        </div>
-        <div class="skill-card">
-          <div class="skill-icon"><i class="fas fa-flask"></i></div>
+        <div class="skill-card hud-panel tilt-card reveal-up">
+          <div class="skill-icon py-blue"><i class="fas fa-flask"></i></div>
           <h3>Flask</h3>
-          <p>Web apps, APIs, PWA backends</p>
+          <p>Production web apps, REST APIs, routing &amp; PWA backends</p>
+          <div class="skill-bar"><span data-width="94%"></span></div>
         </div>
-        <div class="skill-card">
-          <div class="skill-icon"><i class="fas fa-database"></i></div>
+        <div class="skill-card hud-panel tilt-card reveal-up">
+          <div class="skill-icon py-green"><i class="fas fa-database"></i></div>
           <h3>SQLite + SQLAlchemy</h3>
-          <p>Database design & ORM</p>
+          <p>Relational schema design, ORM models &amp; secure storage</p>
+          <div class="skill-bar"><span data-width="90%"></span></div>
         </div>
-        <div class="skill-card">
-          <div class="skill-icon"><i class="fab fa-html5"></i></div>
-          <h3>HTML & CSS</h3>
-          <p>Semantic markup & modern styling</p>
+        <div class="skill-card hud-panel tilt-card reveal-up">
+          <div class="skill-icon py-gold"><i class="fas fa-shield-halved"></i></div>
+          <h3>Security &amp; Utilities</h3>
+          <p>In-memory steganography, EXIF forensics &amp; file engines</p>
+          <div class="skill-bar"><span data-width="92%"></span></div>
         </div>
-        <div class="skill-card">
-          <div class="skill-icon"><i class="fab fa-js"></i></div>
+        <div class="skill-card hud-panel tilt-card reveal-up">
+          <div class="skill-icon py-cyan"><i class="fab fa-html5"></i></div>
+          <h3>HTML5 &amp; CSS3</h3>
+          <p>Semantic structure, responsive layouts &amp; modern styling</p>
+          <div class="skill-bar"><span data-width="86%"></span></div>
+        </div>
+        <div class="skill-card hud-panel tilt-card reveal-up">
+          <div class="skill-icon py-gold"><i class="fab fa-js"></i></div>
           <h3>JavaScript</h3>
-          <p>Interactivity & frontend logic</p>
+          <p>Dynamic UI logic, API fetches &amp; interactive tools</p>
+          <div class="skill-bar"><span data-width="84%"></span></div>
         </div>
-        <div class="skill-card">
-          <div class="skill-icon"><i class="fas fa-mobile-alt"></i></div>
-          <h3>PWA</h3>
-          <p>Installable progressive web apps</p>
+        <div class="skill-card hud-panel tilt-card reveal-up">
+          <div class="skill-icon py-violet"><i class="fas fa-mobile-screen-button"></i></div>
+          <h3>PWA Systems</h3>
+          <p>Installable offline-ready progressive web applications</p>
+          <div class="skill-bar"><span data-width="88%"></span></div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- Team Projects Section -->
   <section id="team" class="section">
     <div class="container">
-      <h2 class="section-title">Team Projects</h2>
-      <p class="section-subtitle">Built together with <strong>Anubhab Dutta</strong></p>
+      <div class="section-head reveal-up">
+        <span class="section-kicker">// 04. CO-OP_MISSIONS</span>
+        <h2 class="section-title">Team <span>Projects</span></h2>
+        <p class="section-subtitle">Engineered together with <strong>Anubhab Dutta</strong> — Backend by Arnab, Frontend by Anubhab</p>
+      </div>
       <div class="projects-grid" id="team-grid"></div>
     </div>
   </section>
 
+  <!-- Solo Projects Section with Interactive Sci-Fi Filter -->
   <section id="projects" class="section section-alt">
     <div class="container">
-      <h2 class="section-title">Solo Projects</h2>
-      <p class="section-subtitle">Projects I built myself (some UI improved by Anubhab)</p>
+      <div class="section-head reveal-up">
+        <span class="section-kicker">// 05. SOLO_DEPLOYMENTS</span>
+        <h2 class="section-title">Solo <span>Projects</span></h2>
+        <p class="section-subtitle">Python systems, utilities &amp; web apps I built myself (some UI enhanced by Anubhab)</p>
+      </div>
+
+      <div class="project-filters reveal-up" id="solo-filters" role="tablist" aria-label="Filter solo projects">
+        <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Modules</button>
+        <button type="button" class="filter-btn" data-filter="python" role="tab" aria-selected="false"><i class="fab fa-python"></i> Python</button>
+        <button type="button" class="filter-btn" data-filter="live" role="tab" aria-selected="false"><i class="fas fa-signal"></i> Live Now</button>
+        <button type="button" class="filter-btn" data-filter="ui" role="tab" aria-selected="false"><i class="fas fa-wand-magic-sparkles"></i> UI Polish</button>
+      </div>
+
       <div class="projects-grid" id="solo-grid"></div>
     </div>
   </section>
 
+  <!-- Contact Section -->
   <section id="contact" class="section">
     <div class="container">
-      <h2 class="section-title">Get In Touch</h2>
-      <p class="section-subtitle">Feel free to reach out for collaborations or just a chat</p>
+      <div class="section-head reveal-up">
+        <span class="section-kicker">// 06. COMM_CHANNELS</span>
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+        <p class="section-subtitle">Reach out for Python backend builds, full-stack collaborations, or tech discussions</p>
+      </div>
+
       <div class="contact-grid">
-        <a href="mailto:arnabadhikari12517y@gmail.com" class="contact-card">
-          <i class="fas fa-envelope"></i>
+        <a href="mailto:arnabadhikari12517y@gmail.com" class="contact-card hud-panel tilt-card reveal-up" data-copy="arnabadhikari12517y@gmail.com">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
           <h3>Email</h3>
           <p>arnabadhikari12517y@gmail.com</p>
+          <span class="contact-action">TRANSMIT <i class="fas fa-arrow-right"></i></span>
         </a>
-        <a href="https://wa.me/919475781056" target="_blank" rel="noopener" class="contact-card">
-          <i class="fab fa-whatsapp"></i>
+        <a href="https://wa.me/919475781056" target="_blank" rel="noopener" class="contact-card hud-panel tilt-card reveal-up">
+          <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
           <h3>WhatsApp</h3>
           <p>+91 94757 81056</p>
+          <span class="contact-action">DIRECT LINK <i class="fas fa-arrow-right"></i></span>
         </a>
-        <a href="https://github.com/arnabadhikari777" target="_blank" rel="noopener" class="contact-card">
-          <i class="fab fa-github"></i>
+        <a href="https://github.com/arnabadhikari777" target="_blank" rel="noopener" class="contact-card hud-panel tilt-card reveal-up">
+          <div class="contact-icon"><i class="fab fa-github"></i></div>
           <h3>GitHub</h3>
           <p>@arnabadhikari777</p>
+          <span class="contact-action">VIEW REPOS <i class="fas fa-arrow-right"></i></span>
         </a>
-        <a href="https://www.linkedin.com/in/arnab-adhikari-377277433" target="_blank" rel="noopener" class="contact-card">
-          <i class="fab fa-linkedin-in"></i>
+        <a href="https://www.linkedin.com/in/arnab-adhikari-377277433" target="_blank" rel="noopener" class="contact-card hud-panel tilt-card reveal-up">
+          <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
           <h3>LinkedIn</h3>
           <p>Arnab Adhikari</p>
+          <span class="contact-action">CONNECT <i class="fas fa-arrow-right"></i></span>
         </a>
       </div>
     </div>
   </section>
 
+  <!-- Footer -->
   <footer class="footer">
-    <div class="container">
-      <p>Made with <i class="fas fa-heart"></i> by Arnab Adhikari ? Open to collaborations</p>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-bracket">[</span>Arnab<span class="logo-ext">.py</span><span class="logo-bracket">]</span>
+      </div>
+      <p>Crafted with <i class="fas fa-heart"></i> &amp; <i class="fab fa-python py-foot-icon"></i> by Arnab Adhikari · Open to collaborations</p>
       <div class="footer-socials">
-        <a href="https://github.com/arnabadhikari777" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/arnab-adhikari-377277433" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://www.instagram.com/arnabadhikari777" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+        <a href="https://github.com/arnabadhikari777" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/arnab-adhikari-377277433" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.instagram.com/arnabadhikari777" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
       </div>
     </div>
   </footer>
 
-  <button id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+  <!-- Back to Top Thruster -->
+  <button id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
 
-  <div class="lightbox" id="lightbox">
-    <button class="lb-close" aria-label="Close"><i class="fas fa-xmark"></i></button>
-    <img src="" alt="" />
-    <p class="lb-cap"></p>
+  <!-- Sci-Fi Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="lb-shell">
+      <div class="lb-topbar">
+        <div class="lb-meta">
+          <span class="lb-device-badge" id="lb-device">CAPTURE</span>
+          <span class="lb-cap" id="lb-cap"></span>
+        </div>
+        <button class="lb-close" id="lb-close" aria-label="Close Preview"><i class="fas fa-xmark"></i></button>
+      </div>
+      <div class="lb-stage">
+        <img id="lb-img" src="" alt="" />
+      </div>
+      <div class="lb-actions" id="lb-actions"></div>
+    </div>
   </div>
+
+  <!-- Sci-Fi HUD Toast Notification -->
+  <div class="hud-toast" id="hud-toast" role="status" aria-live="polite"></div>
 
   <script src="js/projects.js"></script>
   <script src="js/script.js"></script>

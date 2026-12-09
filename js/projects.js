@@ -1,5 +1,14 @@
 /* =====================================================
    Arnab Adhikari — Projects Data
+   -----------------------------------------------------
+   Tips for adding screenshots & links later:
+   - Put screenshots in `images/` matching the `image` path.
+   - `orientation`: "auto" (default) automatically detects
+     phone (portrait) vs desktop (landscape) screenshots!
+     You can also force "phone" or "desktop" if needed.
+   - Set `demo: "https://..."` whenever a live link is ready;
+     if `null`, the Live Demo button stays visible in a
+     sleek "Coming Soon" HUD state.
    ===================================================== */
 
 const PROJECTS = [
@@ -7,6 +16,7 @@ const PROJECTS = [
   {
     title: "A.A. News",
     image: "images/aa-news.jpg",
+    orientation: "auto",
     type: "team",
     desc: "A live Indian news portal with category filters, verified headlines and a clean reading experience. Backend by Arnab, Frontend by Anubhab.",
     tech: ["Python", "Flask", "News API", "Live"],
@@ -17,9 +27,10 @@ const PROJECTS = [
   {
     title: "Friendly Flux",
     image: "images/friendly-flux.jpg",
+    orientation: "auto",
     type: "team",
     desc: "Educational platform for Physics, Chemistry & Mathematics with interactive formulas, equation solving and visualizations. Live on PythonAnywhere.",
-    tech: ["JavaScript", "Education", "Math", "Live"],
+    tech: ["Python", "JavaScript", "Education", "Live"],
     demo: "https://arnabmathclass.pythonanywhere.com/",
     code: "https://github.com/arnabadhikari777/Math-class.",
     creators: "Arnab (Backend) + Anubhab (Frontend)"
@@ -27,9 +38,10 @@ const PROJECTS = [
   {
     title: "Beyonder AI 2.0",
     image: "images/beyonder-ai.jpg",
+    orientation: "auto",
     type: "team",
     desc: "Student-focused AI learning companion with multiple modes (Normal, Smart, Thinker, Speedy), Markdown & Math support. Installable as PWA.",
-    tech: ["JavaScript", "Flask", "AI", "PWA"],
+    tech: ["Python", "Flask", "AI", "PWA"],
     demo: "https://duttaanubhab777-code.github.io/Beyonder-Ai-2.0/",
     code: "https://github.com/arnabadhikari777/Beyonder-Ai-2.0",
     creators: "Arnab (Backend) + Anubhab (Frontend)"
@@ -39,6 +51,7 @@ const PROJECTS = [
   {
     title: "My Money Manager",
     image: "images/money-manager.jpg",
+    orientation: "auto",
     type: "ui",
     desc: "Full personal-finance PWA with multi-account tracking (Bank, UPI, Cash with note denominations), budgets, statistics, encrypted notes, backup & push reminders.",
     tech: ["Python", "Flask", "SQLite", "PWA"],
@@ -49,9 +62,10 @@ const PROJECTS = [
   {
     title: "My Portfolio",
     image: "images/portfolio.jpg",
+    orientation: "auto",
     type: "ui",
-    desc: "This portfolio website itself. Originally built by Arnab, with significant UI/UX improvements and polish by Anubhab Dutta.",
-    tech: ["HTML", "CSS", "JavaScript"],
+    desc: "This portfolio website itself. Originally built by Arnab, with significant UI/UX improvements and sci-fi Python-core visual engineering.",
+    tech: ["HTML", "CSS", "JavaScript", "Sci-Fi UI"],
     demo: "https://arnabadhikari777.github.io/My-Portfolio./",
     code: "https://github.com/arnabadhikari777/My-Portfolio.",
     creators: "Arnab (Core) · UI improved by Anubhab"
@@ -61,6 +75,7 @@ const PROJECTS = [
   {
     title: "My Weather App",
     image: "images/weather-app.jpg",
+    orientation: "auto",
     type: "solo",
     desc: "Clean Flask weather app showing live temperature, humidity, wind speed and OpenWeatherMap icons for any city. Glass-style UI with gradient background.",
     tech: ["Python", "Flask", "API", "Live"],
@@ -71,6 +86,7 @@ const PROJECTS = [
   {
     title: "Nebula Secret",
     image: "images/nebula-secret.jpg",
+    orientation: "auto",
     type: "solo",
     desc: "Secure steganography & image-forensics suite. Hide secret messages inside images using LSB, or inspect EXIF metadata (camera, GPS, timestamps). Privacy-first — processed in memory.",
     tech: ["Python", "Flask", "Steganography", "Live"],
@@ -81,6 +97,7 @@ const PROJECTS = [
   {
     title: "Nebula File Organizer",
     image: "images/file-organizer.jpg",
+    orientation: "auto",
     type: "solo",
     desc: "Web-based tool that automatically sorts uploaded files into categories (Images, Documents, Videos, Audio, Archives) and returns a clean ZIP download.",
     tech: ["Python", "Flask", "Utility"],
@@ -91,6 +108,7 @@ const PROJECTS = [
   {
     title: "Nebula QR Re-generator",
     image: "images/qr-regen.jpg",
+    orientation: "auto",
     type: "solo",
     desc: "Smart payment & brand QR re-engineering studio. Upload any QR, restyle with custom colours, embed logo and download a fresh branded QR code.",
     tech: ["Python", "QR Code", "Utility"],
@@ -101,6 +119,7 @@ const PROJECTS = [
   {
     title: "Satellite Tracker",
     image: "images/satellite.jpg",
+    orientation: "auto",
     type: "solo",
     desc: "Simple satellite tracking web app built with pure HTML. Track satellites in real time from the browser.",
     tech: ["HTML", "JavaScript", "Live"],
@@ -111,6 +130,7 @@ const PROJECTS = [
   {
     title: "Nebula File Compressor",
     image: "images/file-compressor.jpg",
+    orientation: "auto",
     type: "solo",
     desc: "Lightweight Python tool that compresses files and folders to reduce storage size easily.",
     tech: ["Python", "Utility"],
@@ -121,6 +141,7 @@ const PROJECTS = [
   {
     title: "Nebula Passportgrid",
     image: "images/passportgrid.jpg",
+    orientation: "auto",
     type: "solo",
     desc: "JavaScript utility for generating passport-size photo grids and layouts.",
     tech: ["JavaScript", "Utility"],

@@ -1,53 +1,37 @@
-# Arnab Adhikari — Portfolio (New Design)
+# Arnab Adhikari — Sci-Fi Python Core Portfolio
 
-Modern, fully responsive personal portfolio.
+Next-generation, GPU-accelerated Sci-Fi portfolio themed around **Python** mastery — engineered for 60 FPS performance on both mobile and desktop with zero lag.
 
-## How to use
+## Highlights
 
-1. Open `index.html` in any browser (or use a local server).
-2. Replace the placeholder images in the `images/` folder with real screenshots.
+- **Python Sci-Fi Neural Core UI**: Adaptive neural constellation & Python bytecode canvas, kernel boot preloader, glitch-scramble hero title, orbital HUD avatar scanner, interactive `developer.py` REPL, and Python Ecosystem Mastery flagship module.
+- **Smart Phone vs. Desktop Screenshot Framing**: Automatically inspects each project screenshot's natural aspect ratio (`orientation: "auto"`):
+  - **Phone screenshots** (portrait, e.g. `aa-news.jpg`) render in full inside a holographic smartphone frame with zero cropping.
+  - **Desktop screenshots** (landscape) render inside a widescreen sci-fi browser window frame.
+  - **Missing screenshots** render a clean Python HUD schematic placeholder until you add the image.
+- **Always-Visible Live Demo & Code Buttons**: Every project card displays both buttons. Projects without a live URL yet show a styled pending state and HUD toast notification — simply add the URL to `demo` in `js/projects.js` to activate.
+- **Zero-Lag Mobile & Desktop Performance**: GPU-only CSS animations (`transform`, `opacity`, `clip-path`), capped canvas DPR, automatic background-tab pause, and touch-aware effects.
 
-## Required Screenshots
+## Adding Screenshots & Live Demo Links
 
-Put these files inside the `images/` folder:
-
-| File name              | Project                  |
-|------------------------|--------------------------|
-| profile.jpg            | Your profile photo       |
-| aa-news.jpg            | A.A. News                |
-| friendly-flux.jpg      | Friendly Flux / Math Class |
-| beyonder-ai.jpg        | Beyonder AI 2.0          |
-| money-manager.jpg      | My Money Manager         |
-| portfolio.jpg          | This Portfolio           |
-| weather-app.jpg        | My Weather App           |
-| nebula-secret.jpg      | Nebula Secret            |
-| file-organizer.jpg     | Nebula File Organizer    |
-| qr-regen.jpg           | Nebula QR Re-generator   |
-| satellite.jpg          | Satellite Tracker        |
-| file-compressor.jpg    | Nebula File Compressor   |
-| passportgrid.jpg       | Nebula Passportgrid      |
-
-If an image is missing, a placeholder will be shown automatically.
+1. Drop screenshots inside `images/` matching the filenames in `js/projects.js` (e.g. `friendly-flux.jpg`, `beyonder-ai.jpg`, `money-manager.jpg`, etc.).
+2. Update `demo: null` to `demo: "https://your-live-link"` in `js/projects.js` whenever a deployment goes live.
+3. Portrait phone screenshots and landscape desktop screenshots are detected automatically — or set `orientation: "phone"` / `"desktop"` per project if you want to override.
 
 ## Structure
 
-```
-Arnab-Portfolio-New/
+```text
+My-Portfolio/
 ├── index.html
 ├── css/
 │   └── style.css
 ├── js/
 │   ├── projects.js
 │   └── script.js
-├── images/          ← put screenshots here
+├── images/
 └── README.md
 ```
 
-## Deploy
-
-- GitHub Pages: push this folder and enable Pages from the `main` branch / root.
-- Or any static host (Netlify, Vercel, etc.).
-
 ---
 
-Made by Arnab Adhikari · Open to collaborations
+Crafted by Arnab Adhikari · Open to collaborations
